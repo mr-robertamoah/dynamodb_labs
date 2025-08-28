@@ -1,0 +1,7 @@
+# Ignore LinkedIn post
+linkedin_post.md
+
+# Common files to ignore
+.DS_Store
+Thumbs.db
+*.log
